@@ -1,0 +1,518 @@
+@charset "UTF-8";
+
+/* ==================================================
+   Contact Form Section Styles
+   ================================================== */
+
+.contact-form {
+  background: #ffffff;
+  --section-title-offset: 0px;
+}
+
+.contact-form > .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: none;
+  padding-left: 80px;
+  padding-right: 80px;
+  padding-top: 63px;
+  padding-bottom: 63px;
+}
+
+.contact-form__header {
+  width: 100%;
+  padding-left: 80px;
+  padding-right: 80px;
+  padding-top: 63px;
+  padding-bottom: 47px;
+  text-align: center;
+  display: grid;
+  gap: 35px;
+}
+
+.contact-form__title {
+  margin: 0;
+  color: #0b3da6;
+  font-size: clamp(2rem, 2.4vw, 2.65rem);
+  font-weight: 900;
+  letter-spacing: 0.01em;
+}
+
+.contact-form__subtitle {
+  margin: 0 auto;
+  width: 1025px;
+  max-width: 100%;
+  height: 20px;
+  color: var(--System-Gray-900, #212121);
+  text-align: center;
+  font-feature-settings: 'liga' off, 'clig' off;
+  font-family: "Noto Sans Thai", sans-serif;
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px; /* 90.909% */
+}
+
+.contact-form__card {
+  width: 920px;
+  background: #ffffff;
+  border: 1px solid rgba(8, 37, 91, 0.12);
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+  padding: 34px 107px;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.contact-form__grid {
+  display: grid;
+  gap: 1.1rem;
+}
+
+.contact-form__row {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 1.5rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-form__label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  font-weight: 800;
+  color: #0b0f1a;
+  font-size: 0.95rem;
+}
+
+.contact-form__required {
+  font-family: "Noto Sans Thai", var(--font-sans);
+  font-weight: 500;
+  font-size: 14px;
+  color: rgba(11, 15, 26, 0.42);
+}
+
+.contact-form__field input,
+.contact-form__field textarea {
+  width: 100%;
+  border: 1px solid rgba(8, 37, 91, 0.12);
+  background: rgba(8, 37, 91, 0.03);
+  border-radius: 4px;
+  padding: 0.7rem 0.9rem;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.contact-form__field input::placeholder,
+.contact-form__field textarea::placeholder {
+  color: rgba(11, 15, 26, 0.42);
+  font-family: "Noto Sans Thai", var(--font-sans);
+  font-size: 14px;
+  font-weight: 500;
+  opacity: 1;
+}
+
+.contact-form__field textarea {
+  resize: vertical;
+  min-height: 96px;
+}
+
+.contact-form__field input:focus,
+.contact-form__field textarea:focus {
+  border-color: rgba(11, 61, 166, 0.55);
+  box-shadow: 0 0 0 3px rgba(11, 61, 166, 0.15);
+}
+
+.contact-form__actions {
+  margin-top: 1.75rem;
+  display: grid;
+  justify-items: center;
+  gap: 0.75rem;
+}
+
+.contact-form__submit {
+  width: 170px;
+  height: 48px;
+  border-radius: 50px;
+  background: #0b3da6;
+  color: #ffffff;
+  border: 1px solid #0b3da6;
+  font-weight: 800;
+}
+
+.contact-form__submit:hover {
+  filter: brightness(0.98);
+}
+
+.contact-form__note {
+  margin: 0;
+  color: #000;
+  font-family: "Noto Sans Thai", var(--font-sans);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-align: center;
+}
+
+.contact-form__meta {
+  width: min(920px, 100%); /* ใช้ขอบเขตเดียวกับกล่องฟอร์ม */
+  margin: 57px auto; /* ห่างจากกล่องฟอร์ม 57px */
+  position: relative;
+  min-height: 24px; /* กัน parent ยุบเมื่อ child เป็น absolute */
+  color: rgba(11, 15, 26, 0.75);
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.contact-form__meta-item {
+  position: absolute;
+  top: 0;
+  min-width: 0;
+  white-space: nowrap;
+}
+
+.contact-form__meta-item:first-child {
+  width: 172.541px;
+  left: calc(50% - 220px - 172.541px); /* phone อยู่ซ้ายของ Hours 220px */
+}
+
+.contact-form__meta-item:first-child .contact-form__meta-title {
+  width: 172.541px;
+  color: #000;
+  font-family: "Noto Sans Thai", sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.contact-form__meta-item:last-child {
+  left: 50%; /* Hours เริ่มจากกึ่งกลางของกล่องฟอร์ม */
+  text-align: left;
+}
+
+.contact-form__meta-muted {
+  font-weight: 600;
+  color: rgba(11, 15, 26, 0.55);
+}
+
+.contact-form__meta-hours {
+  color: #000;
+  font-family: "Noto Sans Thai", var(--font-sans);
+  font-size: 0.9rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.contact-form__meta-hours .contact-form__meta-muted {
+  color: inherit;
+  font-weight: inherit;
+}
+
+/* ==================================================
+   Mobile: < 768px
+   ================================================== */
+@media (max-width: 767px) {
+  .section.contact-form {
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 38px;
+    padding-bottom: 38px;
+  }
+
+  .contact-form > .container {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .contact-form__header {
+    max-width: 100%;
+    gap: 1.5rem;
+    padding-left: 28px;
+    padding-right: 28px;
+    padding-top: 38px;
+    padding-bottom: 17px;
+    margin-bottom: 17px;
+  }
+
+  .contact-form__title {
+    font-size: 20px;
+    color: #0b3da6;
+    font-family: "Noto Sans Thai";
+    font-weight: 900;
+    letter-spacing: 0.01em;
+  }
+
+  .contact-form__subtitle {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    font-size: 14px;
+    color: #212121;
+    font-family: "Noto Sans Thai";
+    line-height: 1.5;
+  }
+
+  .contact-form__card {
+    width: 365px;
+    padding: 25px 15px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1px solid rgba(8, 37, 91, 0.12);
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+  }
+
+  .contact-form__grid {
+    gap: 1rem;
+  }
+
+  .contact-form__row {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+    align-items: flex-start;
+  }
+
+  .contact-form__label {
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+    gap: 0.5rem;
+    font-size: 14px;
+    font-family: "Noto Sans Thai";
+  }
+
+  .contact-form__required {
+    font-size: 12px;
+  }
+
+  .contact-form__field input,
+  .contact-form__field textarea {
+    padding: 0.6rem 0.8rem;
+    font-size: 14px;
+    font-family: "Noto Sans Thai";
+  }
+
+  .contact-form__field textarea {
+    min-height: 80px;
+  }
+
+  .contact-form__actions {
+    margin-top: 1.5rem;
+    gap: 0.5rem;
+  }
+
+  .contact-form__submit {
+    width: 165px;
+    height: 42px;
+    font-size: 16px;
+    font-family: "Noto Sans Thai";
+  }
+  
+    .contact-form__submit:hover {
+    filter: brightness(0.98);
+  }
+
+  .contact-form__note {
+    font-size: 12px;
+    font-family: "Noto Sans Thai";
+  }
+
+  .contact-form__meta {
+    width: 100%;
+    max-width: 100%;
+    margin: 2rem auto;
+    position: relative;
+    min-height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    justify-content: center;
+  }
+
+  .contact-form__meta-item {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    text-align: center;
+    white-space: normal;
+  }
+
+  .contact-form__meta-item:first-child {
+    width: 100%;
+    left: auto;
+  }
+
+  .contact-form__meta-item:first-child .contact-form__meta-title {
+    width: 100%;
+    font-size: 14px;
+    font-family: "Noto Sans Thai";
+  }
+
+  .contact-form__meta-item:last-child {
+    left: auto;
+    text-align: center;
+  }
+
+  .contact-form__meta-hours {
+    font-size: 14px;
+    font-family: "Noto Sans Thai";
+    text-align: center;
+  }
+}
+
+/* ==================================================
+   Tablet: 768px - 991px
+   ================================================== */
+@media (min-width: 768px) and (max-width: 991px) {
+  .contact-form > .container {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .contact-form__header {
+    max-width: 100%;
+    gap: 1.5rem;
+    padding-left: 28px;
+    padding-right: 28px;
+    padding-top: 38px;
+    margin-bottom: 17px;
+  }
+
+  .contact-form__title {
+    color: #02409B;
+    text-align: center;
+    font-feature-settings: 'liga' off, 'clig' off;
+    font-family: "Noto Sans Thai";
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 40px; /* 166.667% */
+  }
+
+  .contact-form__subtitle {
+    width: 100%;
+    height: auto;
+    font-size: 16px;
+    color: #212121;
+    font-family: "Noto Sans Thai";
+    line-height: 1.5;
+  }
+
+  .contact-form__card {
+    padding: 28px 24px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1px solid rgba(8, 37, 91, 0.12);
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    width: 364.903px;
+    height: 576.345px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .contact-form__grid {
+    gap: 1.25rem;
+  }
+
+  .contact-form__row {
+    grid-template-columns: 180px 1fr;
+    gap: 1.25rem;
+    align-items: center;
+  }
+
+  .contact-form__label {
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+    gap: 0.75rem;
+    font-size: 15px;
+    font-family: "Noto Sans Thai";
+  }
+
+  .contact-form__required {
+    font-size: 13px;
+  }
+
+  .contact-form__field input,
+  .contact-form__field textarea {
+    padding: 0.65rem 0.85rem;
+    font-size: 15px;
+    font-family: "Noto Sans Thai";
+  }
+
+  .contact-form__field textarea {
+    min-height: 90px;
+  }
+
+  .contact-form__actions {
+    margin-top: 1.75rem;
+    gap: 20px;
+  }
+
+  .contact-form__submit {
+    width: 150px;
+    height: 46px;
+    font-size: 15px;
+    font-family: "Noto Sans Thai";
+  }
+
+  .contact-form__note {
+    font-size: 13px;
+    font-family: "Noto Sans Thai";
+  }
+
+  .contact-form__meta {
+    width: 100%;
+    max-width: 100%;
+    margin: 2.5rem;
+    position: relative;
+    min-height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .contact-form__meta-item {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    text-align: center;
+    white-space: normal;
+  }
+
+  .contact-form__meta-item:first-child {
+    width: 100%;
+    left: auto;
+  }
+
+  .contact-form__meta-item:first-child .contact-form__meta-title {
+    width: 100%;
+    font-size: 15px;
+    font-family: "Noto Sans Thai";
+  }
+
+  .contact-form__meta-item:last-child {
+    left: auto;
+    text-align: center;
+  }
+
+  .contact-form__meta-hours {
+    font-size: 15px;
+    font-family: "Noto Sans Thai";
+    text-align: center;
+  }
+}
+

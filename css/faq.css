@@ -1,0 +1,361 @@
+@charset "UTF-8";
+
+/* ==================================================
+   FAQ Section Styles
+   ================================================== */
+
+.faq {
+  background: #eef2f6;
+}
+
+.section.faq {
+  background: #eef2f6;
+  padding-top: 63px;
+  padding-bottom: 63px;
+  padding-left: 80px;
+  padding-right: 80px;
+}
+
+.faq__header {
+  max-width: none;
+  margin: 0 0 2.25rem;
+  text-align: left;
+  display: grid;
+  gap: 0.65rem;
+  justify-content: center;
+}
+
+.faq__title {
+  margin: 0;
+  font-size: clamp(1.85rem, 2.2vw, 2.4rem);
+  font-weight: 900;
+  color: #0b0f1a;
+  text-align: center;
+}
+
+.faq__subtitle {
+  margin: 0;
+  color: rgba(11, 15, 26, 0.72);
+  font-size: 0.98rem;
+}
+
+.faq__list {
+  margin: 0;
+}
+
+.faq__panel {
+  width: 952px;
+  max-width: 100%;
+  margin: 0 auto;
+  background: #344c711a;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+  padding: 2.25rem 2.5rem;
+}
+
+.faq-item {
+  border-bottom: 1px dashed rgba(8, 37, 91, 0.25);
+  padding: 1.15rem 0;
+}
+
+.faq-item:first-child {
+  padding-top: 0;
+}
+
+.faq-item:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.faq-item__summary {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 44px 1fr 40px;
+  align-items: center;
+  gap: 1.25rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.faq-item__summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item__badge {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  font-weight: 900;
+  font-size: 20px;
+  border-radius: 0;
+}
+
+.faq-item__badge--q {
+  background: #0b3da6;
+  color: #FFF;
+  font-family: "Noto Sans Thai";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  border-radius: 0;
+}
+
+.faq-item__badge--a {
+  background: #ffffff;
+  color: #0b3da6;
+  border: 1px solid rgba(11, 61, 166, 0.55);
+  font-family: "Noto Sans Thai";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  border-radius: 0;
+}
+
+.faq-item__question {
+  font-weight: 800;
+  color: #0b0f1a;
+}
+
+.faq-item__toggle {
+  justify-self: end;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  color: #0b3da6;
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.faq-item__toggle::before {
+  content: "+";
+  transform: translateY(-1px);
+}
+
+.faq-item[open] .faq-item__toggle::before {
+  content: "–";
+}
+
+.faq-item__answer {
+  margin-top: 0.85rem;
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.faq-item__answer p {
+  margin: 0;
+  color: rgba(11, 15, 26, 0.78);
+  line-height: 1.7;
+}
+
+/* ==================================================
+   Mobile: < 768px
+   ================================================== */
+@media (max-width: 767px) {
+  .section.faq {
+    padding-left: 28px;
+    padding-right: 28px;
+    padding-top: 38px;
+    padding-bottom: 38px;
+    background: #eef2f6;
+  }
+
+  .faq .container {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .faq__panel {
+    width: 100%;
+    max-width: 100%;
+    padding: 1.5rem 1rem;
+    margin: 0 auto;
+  }
+
+  .faq__header {
+    margin-bottom: 1.5rem;
+    padding-left: 0;
+    text-align: center;
+  }
+
+  .faq__title {
+    color: #000;
+    text-align: center;
+    font-family: "Noto Sans Thai";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    width: auto;
+  }
+
+  .faq__subtitle {
+    font-size: 14px;
+    color: rgba(11, 15, 26, 0.72);
+    font-family: "Noto Sans Thai";
+    line-height: 1.5;
+  }
+
+  .faq-item {
+    padding: 1rem 0;
+  }
+
+  .faq-item:first-child {
+    padding-top: 0;
+  }
+
+  .faq-item:last-child {
+    padding-bottom: 0;
+  }
+
+  .faq-item__summary {
+    grid-template-columns: 36px 1fr 32px;
+    gap: 0.75rem;
+  }
+
+  .faq-item__badge {
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
+  }
+
+  .faq-item__question {
+    font-size: 14px;
+    font-weight: 800;
+    color: #0b0f1a;
+    font-family: "Noto Sans Thai";
+    line-height: 1.4;
+  }
+
+  .faq-item__toggle {
+    width: 32px;
+    height: 32px;
+    font-size: 18px;
+  }
+
+  .faq-item__answer {
+    margin-top: 0.75rem;
+    grid-template-columns: 36px 1fr;
+    gap: 0.75rem;
+  }
+
+  .faq-item__answer .faq-item__badge {
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
+  }
+
+  .faq-item__answer p {
+    font-size: 14px;
+    color: rgba(11, 15, 26, 0.78);
+    line-height: 1.6;
+    font-family: "Noto Sans Thai";
+  }
+}
+
+/* ==================================================
+   Tablet: 768px - 991px
+   ================================================== */
+@media (min-width: 768px) and (max-width: 991px) {
+  .section.faq {
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 38px;
+    padding-bottom: 38px;
+    background: #eef2f6;
+  }
+
+  .faq .container {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .faq__panel {
+    width: 100%;
+    max-width: 100%;
+    padding: 2rem 1.5rem;
+    margin: 0 auto;
+  }
+
+  .faq__header {
+    margin-bottom: 2rem;
+    padding-left: 0;
+    text-align: center;
+  }
+
+  .faq__title {
+    color: #000;
+    text-align: center;
+    font-family: "Noto Sans Thai";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    width: auto;
+  }
+
+  .faq__subtitle {
+    color: #04233C;
+    text-align: center;
+    font-family: "Noto Sans Thai";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 21px; /* 131.25% */
+  }
+
+  .faq-item {
+    padding: 1.25rem 0;
+  }
+
+  .faq-item__summary {
+    grid-template-columns: 40px 1fr 36px;
+    gap: 1rem;
+  }
+
+  .faq-item__badge {
+    width: 30px;
+    height: 30px;
+    font-size: 18px;
+  }
+
+  .faq-item__question {
+    color: #04233C;
+    font-family: "Noto Sans Thai";
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 21px; /* 175% */
+  }
+
+  .faq-item__toggle {
+    width: 36px;
+    height: 36px;
+    font-size: 20px;
+  }
+
+  .faq-item__answer {
+    margin-top: 0.85rem;
+    grid-template-columns: 40px 1fr;
+    gap: 1rem;
+  }
+
+  .faq-item__answer .faq-item__badge {
+    width: 30px;
+    height: 30px;
+    font-size: 18px;
+  }
+
+  .faq-item__answer p {
+    color: #04233C;
+    font-family: "Noto Sans Thai";
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 21px; /* 175% */
+  }
+}

@@ -1,0 +1,199 @@
+@charset "UTF-8";
+
+/* ==================================================
+   CTA Strip & Request Button Styles
+   ================================================== */
+
+/* Base Styles (Desktop First) */
+.cta-strip {
+  background: #02409B;
+  padding: 2.25rem 0;
+}
+
+.cta-strip__inner {
+  display: grid;
+  justify-items: center;
+  gap: 1.25rem;
+}
+
+.cta-strip__text {
+  margin: 0;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.92);
+  font-weight: 600;
+  font-size: 18px;
+  font-family: "Noto Sans Thai";
+  letter-spacing: 0.01em;
+}
+
+.cta-strip__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+/* Request Button - Base */
+.request-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  width: 423px;
+  max-width: 100%;
+  height: 55px;
+  padding: 0;
+  background: #e6d66a;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.5);
+  transition: transform 150ms ease, box-shadow 150ms ease;
+  overflow: hidden;
+}
+
+.request-btn__main {
+  flex: 1 1 auto;
+  background: #ffffff;
+  height: 100%;
+  padding: 0 18px;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  border-radius: 999px;
+}
+
+.request-btn .text {
+  font-size: 22px;
+  font-weight: bold;
+  line-height: 1.1;
+  color: #000;
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-family: "Noto Sans Thai";
+}
+
+.request-btn__side {
+  flex: 0 0 auto;
+  height: 100%;
+  width: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.request-btn__circle {
+  width: 49px;
+  height: 49px;
+  background: #003a8f;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.request-btn__circle img {
+  width: 23px;
+  height: 23px;
+}
+
+.request-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.request-btn:focus-visible {
+  outline: 3px solid rgba(0, 58, 143, 0.35);
+  outline-offset: 3px;
+}
+
+/* ==================================================
+   Responsive Styles
+   ================================================== */
+
+/* Mobile: < 768px */
+@media (max-width: 767px) {
+  .cta-strip {
+    padding: 19px 22px;
+    width: 100%; /* ให้เต็มความกว้างของหน้าจอ */
+    justify-items: center;
+    align-items: center;
+  }
+
+  .cta-strip__inner {
+    gap: 20px;
+  }
+
+  .cta-strip__text {
+    font-size: 10px;
+    font-weight: 700;
+    color: #FFFCFC;
+  }
+
+  .cta-strip__actions {
+    flex-direction: column;
+    width: 100%;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .request-btn {
+    width: 100%;
+    max-width: 279px;
+    height: 36px;
+  }
+
+  .request-btn__main {
+    padding: 0 12px;
+  }
+
+  .request-btn .text {
+    font-size: 13px;
+  }
+
+  .request-btn__side {
+    width: 36px;
+  }
+
+  .request-btn__circle {
+    width: 32px;
+    height: 32px;
+  }
+
+  .request-btn__circle img {
+    width: 15px;
+    height: 15px;
+  }
+}
+
+/* Tablet: 768px - 991px */
+@media (min-width: 768px) and (max-width: 991px) {
+  .request-btn {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .cta-strip__actions {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* Desktop: >= 992px */
+@media (min-width: 992px) {
+  .request-btn {
+    max-width: 423px;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .cta-strip {
+    display: none;
+  }
+}

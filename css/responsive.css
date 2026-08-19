@@ -1,0 +1,1911 @@
+@charset "UTF-8";
+
+/* ==================================================
+   Responsive Styles
+   ================================================== */
+
+/* Mobile First Approach */
+
+/* ==================================================
+   Mobile: < 768px
+   ================================================== */
+@media (max-width: 767px) {
+  /* Section Padding */
+
+  .summary-block {
+    padding-left: 28px;
+    padding-right: 28px;
+    padding-top: 38px;
+    padding-bottom: 38px;
+    height: auto;
+  }
+
+  /* Hero Section */
+  .hero-block {
+    width: 100%;
+    height: 100vh;
+    max-width: 100%;
+  }
+
+  .hero-block__media {
+    width: 100%;
+    height: 100%;
+  }
+
+  .hero-block__media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .hero-block__inner {
+    padding: clamp(2rem, 5vw, 3rem) 1.5rem;
+  }
+
+  .hero-title {
+    font-size: clamp(1.75rem, 6vw, 2.25rem) !important;
+    line-height: 1.3 !important;
+  }
+
+  .hero-eyebrow {
+    color: rgba(255, 255, 255, 0.70);
+    text-align: center;
+    font-family: "Noto Sans Thai";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 23px !important;
+  }
+
+  .hero-highlight-cards {
+    width: 100%;
+    gap: 1rem;
+    height: auto;
+    min-height: 84px;
+    flex-wrap: wrap;    
+    padding: 29px 50px;
+  }
+
+  .hero-highlight-card {
+    font-size: 14px;
+    padding-left: 0.8rem;
+    justify-content: start;
+  }
+
+  .hero-highlight-card::before {
+    left: 0;
+  }
+
+  .hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 33px;
+    max-width: 1200px;
+    color: #fff;
+  }
+
+  /* Summary About */
+  .summary-about__content {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .summary-about__header {
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+
+  .summary-about__image img {
+    width: 100%;
+    height: 230px;
+    border-radius: 10px;
+    display: block;
+    object-fit: cover;
+  }
+
+  .summary-about__text {
+    order: 2;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .summary-about__header h2 {
+    color: #02409B !important;
+    font-family: "Noto Sans Thai" !important;
+    font-size: 24px !important;
+    font-style: normal !important;
+    font-weight: 700 !important;
+    line-height: 32px !important;
+    width: auto !important;
+    text-align: left !important;
+    margin: 0 !important;
+    position: relative !important;
+    padding-left: 15px !important;
+  }
+
+  .summary-about__text h3 {
+    color: #000;
+    font-family: "Noto Sans Thai";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 25px; /* 156.25% */
+    text-align: left;
+  }
+    
+  .summary-about__text p {
+    color: #000;
+    text-align: left;
+    font-family: "Noto Sans Thai";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.6;
+    margin: 0;
+  }
+
+
+  /* Buttons */
+  .btn-lg {
+    font-size: 16px;
+    padding: 0.75rem 1.5rem;
+  }
+
+  .btn-solid {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  /* Hero CTA Button - Mobile */
+  .hero-cta .request-btn {
+    width: auto;
+  }
+
+  .hero-cta .request-btn__main {
+    padding: 0 12px;
+    width: 131px;
+  }
+
+  .hero-cta .request-btn .text {
+    color: #02409B;
+    font-feature-settings: 'liga' off, 'clig' off;
+    font-family: "Noto Sans Thai";
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 22px; /* 122.222% */
+  }
+
+  .hero-cta .request-btn__circle {
+    width: 42px;
+    height: 42px;
+  }
+
+  .hero-cta .request-btn__circle img {
+    width: 20px;
+    height: 20px;
+  }
+
+
+  /* Twonine Showcase */
+  .twonine-showcase {
+    padding-bottom: 38px;
+    padding-left: 57px;
+    padding-right: 57px;
+  }
+
+  .twonine-showcase .container {
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+
+  .twonine-showcase__content {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+  }
+
+  .twonine-showcase__item {
+    padding: 0;
+    position: relative;
+    padding-bottom: 20px;
+    padding-top: 15px;
+  }
+
+  .twonine-showcase__item:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    bottom: 8px;
+    left: 0;
+    right: 0;
+    width: 47px;
+    height: 1px;
+    background: #000000;
+    top: auto;
+  }
+
+  .twonine-showcase__item:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+
+  .twonine-showcase__heading {
+    color: #02409B;
+    font-family: "Noto Sans Thai";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 22px; /* 137.5% */
+    width: 120px;
+    margin-bottom: 10px;
+    width: auto;
+  }
+
+  .twonine-showcase__description {
+    color: #000;
+    font-family: "Noto Sans Thai";
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 20px; /* 166.667% */
+  }
+
+  /* Space Overview */
+  .section.space-overview {
+    padding: 0;
+  }
+
+  .space-overview__grid {
+    padding-left: 28px;
+    padding-right: 28px;
+    padding-top: 38px;
+    padding-bottom: 38px;
+    gap: 0;
+  }
+
+  .space-overview__videos {
+    flex-direction: column;
+    gap: 50px;
+    margin-top: 1.5rem;
+    align-items: center;
+  }
+
+  .video-box.youtube {
+    width: 100%;
+    max-width: 100%;
+    order: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .video-box.youtube .youtube-description {
+    margin: 0;
+    color: #000;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    font-family: "Noto Sans Thai";
+    text-align: left;
+  }
+
+  .video-box.youtube .youtube-description__highlight {
+    color: #02409B;
+    font-family: "Noto Sans Thai";
+    font-size: 0.875rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+
+  .video-box.tiktok {
+    width: 100%;
+    max-width: 100%;
+    order: 2;
+  }
+
+  .video-box.tiktok .tiktok-embed {
+    max-width: 100% !important;
+    min-width: 100% !important;
+  }
+
+  .space-overview .summary-about__header {
+    margin-bottom: 1rem;
+  }
+
+  /* Gallery Block (Choose Section) */
+  .gallery-block {
+    padding-left: 28px;
+    padding-right: 28px;
+    padding-top: 38px;
+    padding-bottom: 38px;
+  }
+
+  .gallery-block .container {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .gallery-block .summary-about__header {
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+
+  .gallery-block .summary-about__header h2 {
+    font-size: 20px;
+    color: #02409B;
+    font-family: "Noto Sans Thai";
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    width: auto;
+    text-align: left;
+  }
+
+  .gallery-block .summary-about__header p {
+    font-size: 14px;
+    color: #000;
+    font-family: "Noto Sans Thai";
+    line-height: 1.5;
+    text-align: left;
+    margin-top: 12px;
+    margin-bottom: 24px;
+  }
+
+  .gallery-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    align-items: center;
+  }
+
+  .gallery-card {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+  }
+
+  .gallery-card img {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    aspect-ratio: 343 / 225;
+    object-fit: cover;
+  }
+
+  .gallery-content {
+    width: 100%;
+    padding-top: 13px;
+    padding-left: 0px;
+    padding-right: 13px;
+    padding-bottom: 13px;
+  }
+
+  .gallery-content h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #000;
+    font-family: "Noto Sans Thai";
+    margin-bottom: 0.5rem;
+    padding-left: 13px;
+  }
+
+  .gallery-content p {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #000;
+    font-family: "Noto Sans Thai";
+    margin-top: 0.5rem;
+    padding-left: 13px;
+  }
+
+  #Choose {
+    background-image: url("../images/service-bg.jpg");
+    /* 🔁 เปลี่ยนเป็นรูป background ที่ต้องการ */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+  
+    /* อ้างอิงขนาด 1604 x 1381 */
+    /* aspect-ratio: 1604 / 1381; */
+  
+    /* ให้เนื้อหาอยู่กลางแนวตั้ง (ถ้าไม่ต้องการลบได้) */
+    display: flex;
+    align-items: flex-start;
+    padding-top: 38px;
+    padding-bottom: 38px;
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+
+
+
+  /* Tenant Slider */
+  .gallery-block #voices {
+    margin-top: 2.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .gallery-block #voices h2 {
+    font-size: 20px;
+    color: #02409B;
+    font-family: "Noto Sans Thai";
+    font-weight: 700;
+    text-align: center;
+  }
+
+  .tenant-slider {
+    width: 100%;
+    height: auto;
+    min-height: 250px;
+    margin: 0 auto;
+  }
+
+  .slide {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    min-height: 250px;
+  }
+
+  .slide-tag {
+    font-size: 18px;
+    margin-bottom: 1rem;
+    font-family: "Noto Sans Thai";
+  }
+
+  .slide-content {
+    gap: 0.75rem;
+  }
+
+  .slide-content p {
+    color: #000;
+  text-align: center;
+  font-feature-settings: 'liga' off, 'clig' off;
+  font-family: "Noto Sans Thai";
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 18px; /* 150% */
+  }
+
+  .slider-arrow {
+    width: auto;
+    height: auto;
+  }
+
+
+  .slider-arrow.left {
+    border-right: 10px solid #02409B;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+  }
+  
+  .slider-arrow.right {
+    right: 1rem;
+    border-left: 10px solid #02409B;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+  }
+  
+  .slider-arrow.left::before,
+  .slider-arrow.right::before {
+    content: "";
+    display: none;
+  }
+
+  /* Plans & Rates */
+  .plans-rates {
+    padding-left: 28px;
+    padding-right: 28px;
+    padding-top: 38px;
+    padding-bottom: 38px;
+  }
+
+  .plans-rates .container {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .plans-rates__header {
+    margin-bottom: 1.5rem;
+  }
+
+  .plans-rates__title {
+    color: #02409B;
+  font-family: "Noto Sans Thai";
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 30px; /* 166.667% */
+  padding-left: 15px;
+  }
+
+  .plans-rates__description {
+    color: #000;
+    text-align: left;
+    font-family: "Noto Sans Thai";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 25px; /* 156.25% */
+    margin-bottom: 1.5rem;
+  }
+
+  .plans-rates__slider {
+    position: relative;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .plans-rates__viewport {
+    overflow: hidden;
+    width: 100%;
+    position: relative;
+    cursor: grab;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: pan-y;
+  }
+
+  .plans-rates__viewport:active {
+    cursor: grabbing;
+  }
+
+  .plans-rates__track {
+    display: flex;
+    transition: transform 0.5s ease;
+    width: calc(100% * 4);
+  }
+
+  .plans-rates__track .plan-card {
+    min-width: calc(100% / 4);
+    flex-shrink: 0;
+    width: calc(100% / 4);
+    max-width: 320px;
+    margin: 0 auto;
+  }
+
+  .plans-rates__slider .slider-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    width: auto;
+    height: auto;
+  }
+
+  .plans-rates__slider .slider-arrow.left {
+    left: 1rem;
+    border-right: 10px solid #02409B;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+  }
+
+  .plans-rates__slider .slider-arrow.right {
+    right: 1rem;
+    border-left: 10px solid #02409B;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+  }
+
+  .plans-rates__slider .slider-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    width: 40px;
+    height: 40px;
+  }
+
+  .plans-rates__slider .slider-arrow.left {
+    left: 12px;
+    border-right: 20px solid #02409B;
+    border-top: 12px solid transparent;
+    border-bottom: 12px solid transparent;
+  }
+
+  .plans-rates__slider .slider-arrow.right {
+    right: 12px;
+    border-left: 20px solid #02409B;
+    border-top: 12px solid transparent;
+    border-bottom: 12px solid transparent;
+  }
+
+  .plans-rates__dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 1.5rem;
+  }
+
+  .plans-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #D9D9D9;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+
+  .plans-dot.active {
+    background: #02409B;
+  }
+
+  .plan-card__media {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 320 / 197.99;
+    background-position: center;
+    background-size: cover;
+  }
+
+  .plan-card__body {
+    padding: 12px 14px 10px;
+  }
+
+  .plan-card__title {
+    color: #000;
+font-feature-settings: 'liga' off, 'clig' off;
+font-family: "Noto Sans Thai";
+font-size: 20px;
+font-style: normal;
+font-weight: 600;
+line-height: 40px; /* 200% */
+  }
+
+  .plan-card__bullets {
+    color: #000;
+    font-feature-settings: 'liga' off, 'clig' off;
+    font-family: "Noto Sans Thai";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 23px; /* 143.75% */
+  }
+
+  .plan-card__price {
+    color: #000;
+    font-feature-settings: 'liga' off, 'clig' off;
+    font-family: "Noto Sans Thai";
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 40px; /* 222.222% */
+  }
+
+  .plan-card__actions {
+    padding: 30px 30px 25px;
+  }
+
+  .plan-card__btn--primary {
+    width: 100%;
+    max-width: 100%;
+    height: 40px;
+    font-size: 14px;
+    font-family: "Noto Sans Thai";
+  }
+
+  /* Progress Block */
+  .progress-block {
+    padding-left: 28px;
+    padding-right: 28px;
+    padding-top: 38px;
+    padding-bottom: 38px;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .construction-progress {
+    width: 100%;
+  }
+
+  .progress-block .summary-about__header {
+    text-align: left;
+    margin-bottom: 1.5rem;
+  }
+
+  .progress-block .summary-about__header h2 {
+    color: #02409B;
+    font-feature-settings: 'liga' off, 'clig' off;
+    font-family: "Noto Sans Thai";
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 35px; /* 145.833% */
+    width: auto;
+  }
+
+  .progress-block .summary-about__header p {
+    font-size: 14px;
+    color: #000000;
+    font-family: "Noto Sans Thai";
+    line-height: 1.5;
+    margin: 0;
+    margin-top: 12px;
+    margin-bottom: 24px;
+  }
+
+  .progress-gallery {
+    width: 100vw;
+    margin: 1.5rem 0 0;
+    position: relative;
+    left: 50%;
+    margin-left: -50vw;
+  }
+
+  .progress-gallery__viewport {
+    padding: 8px 0 14px;
+    cursor: grab;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: pan-x;
+    -webkit-overflow-scrolling: touch;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scroll-padding: 0 28px;
+  }
+
+  .progress-gallery__viewport:active {
+    cursor: grabbing;
+  }
+
+  .progress-gallery__track {
+    gap: 12px;
+    padding: 0 28px 0 28px;
+  }
+
+  .pg-card {
+    width: 280px;
+    height: 210px;
+    flex-shrink: 0;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+  }
+
+  .pg-scrollbar {
+    padding: 16px 28px 0;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .pg-bar {
+    width: 100%;
+    max-width: 100%;
+    height: 14px;
+    padding: 0 28px;
+  }
+
+  .pg-thumb {
+    height: 12px;
+    min-width: 60px;
+  }
+
+  .pg-arrow {
+    width: 10px;
+    height: 10px;
+  }
+
+  /* Floor Guide */
+  .section.floor-guide {
+    padding-left: 28px;
+    padding-right: 28px;
+    padding-top: 38px;
+    padding-bottom: 38px;
+  }
+
+  .floor-guide .summary-about__header {
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+
+  .floor-guide .summary-about__header h2 {
+    color: #02409B;
+    font-feature-settings: 'liga' off, 'clig' off;
+    font-family: "Noto Sans Thai";
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 40px; /* 166.667% */
+    width: auto;
+    text-align: left;
+  }
+
+  .floor-guide .summary-about__header p {
+    font-size: 14px;
+    color: #000;
+    font-family: "Noto Sans Thai";
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+    margin-top: 12px;
+    text-align: left;
+  }
+
+  .floor-guide .container {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .floor-slider {
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .floor-slide {
+    height: auto;
+    min-height: auto;
+    padding-bottom: 12px ;
+    flex-direction: column;
+  }
+
+  .floor-slide-content {
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .floor-plan-image {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .floor-plan-image img {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    border-radius: 4px;
+  }
+
+  .floor-plan-label {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 0 0 12px 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #222222;
+    font-family: "Noto Sans Thai";
+    text-align: left;
+  }
+
+  .floor-description {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+    font-weight: 400;
+    color: #000000;
+    font-family: "Noto Sans Thai";
+    text-align: left;
+  }
+
+  .floor-slider .slider-arrow {
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .floor-slider .slider-arrow.left {
+    left: 8px;
+  }
+
+  .floor-slider .slider-arrow.right {
+    right: 8px;
+  }
+
+  .floor-slider-dots {
+    bottom: 16px;
+  }
+
+  /* Twonine Gallery */
+  .twonine-gallery {
+    padding-top: 38px;
+    padding-bottom: 38px;
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+
+  .twonine-gallery__title {
+    color: #000;
+text-align: center;
+font-family: "Noto Sans Thai";
+font-size: 16px;
+font-style: normal;
+font-weight: 700;
+line-height: 26px; /* 162.5% */
+width: auto;
+height: 78px;
+justify-items: center;
+padding-left: 26px;
+padding-right: 26px;
+  }
+
+  .twonine-gallery__highlight {
+    color: #02409B;
+    font-family: "Noto Sans Thai";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 26px;
+    display: block;
+  }
+
+  .twonine-gallery__tiles {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 5px;
+    justify-content: center;
+    grid-auto-rows: 210px;
+  }
+
+  .twonine-gallery__tile {
+    margin: 0;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .twonine-gallery__tile picture {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .twonine-gallery__tile img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+  }
+
+  /* About TPA */
+  .section.about-tpa {
+    padding-left: 28px;
+    padding-right: 28px;
+    padding-top: 38px;
+    padding-bottom: 15px;
+  }
+
+  .about-tpa .container {
+    padding-left: 0 ;
+    padding-right: 0 ;
+  }
+}
+
+/* Map Modal Styles */
+.map-modal {
+  display: none;
+  position: fixed;
+  z-index: 10000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.9);
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.map-modal-content {
+  position: relative;
+  max-width: 90%;
+  max-height: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.map-modal-close {
+  position: absolute;
+  top: -40px;
+  right: 0;
+  color: #fff;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+  line-height: 1;
+  z-index: 10001;
+  transition: color 0.2s ease;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.map-modal-close:hover {
+  color: #ffdd57;
+}
+
+.map-modal-image {
+  max-width: 100%;
+  max-height: 90vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.map-image-clickable {
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.map-image-clickable:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+}
+
+/* ==================================================
+   Tablet: 768px - 991px
+   ================================================== */
+@media (min-width: 768px) and (max-width: 991px) {
+  /* Section Padding */
+  .section {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+
+  .summary-block {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+
+  /* Hero Section */
+  .hero-block {
+    height: 80vh;
+  }
+
+  .hero-block__inner {
+    padding: clamp(3rem, 5vw, 4rem) 2rem;
+  }
+
+  .hero-title {
+    color: #FFF;
+text-align: center;
+font-family: "Noto Sans Thai";
+font-size: 27px;
+font-style: normal;
+font-weight: 700;
+line-height: 40px; /* 148.148% */
+letter-spacing: -0.27px;
+  }
+
+  .hero-highlight-cards {
+    padding: 1.5rem 2rem;
+    gap: 1.5rem;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    min-height: 102px;
+    flex-wrap: wrap;
+    justify-content: start;
+  }
+
+  /* Summary About */
+  .summary-about__content {
+    grid-template-columns: 1fr;
+    width: 100%;
+    height: auto;
+    gap: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .summary-about__header {
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+
+  .summary-about__image {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    order: 1;
+    width: 100%;
+    max-width: 553px;
+    margin-bottom: 1.5rem;
+  }
+
+  .summary-about__image picture {
+    width: 100% !important;
+    max-width: 553px;
+    height: auto !important;
+    display: block !important;
+  }
+
+  .summary-about__image img {
+    display: block !important;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+
+  .summary-about__text {
+    order: 2;
+    width: 100%;
+    max-width: 553px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+
+  /* Container */
+  .container {
+    padding-left: 2rem;
+    padding-right: 2rem;
+    display: inline-flex;
+  }
+
+  .twonine-showcase .container {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+
+  /* Twonine Gallery */
+  .twonine-gallery {
+    padding-top: 38px;
+    padding-bottom: 38px;
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+
+  .twonine-gallery .container {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+
+  .twonine-gallery__highlight {
+    color: #02409B;
+    display: block;
+  }
+
+  .twonine-gallery__tiles {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    justify-content: center;
+    grid-auto-rows: 190px;
+  }
+
+  .twonine-gallery__tile {
+    margin: 0;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .twonine-gallery__tile picture {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .twonine-gallery__tile img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+  }
+
+  /* Space Overview - Tablet */
+  .section.space-overview {
+    padding: 0;
+  }
+
+  .space-overview__grid {
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-top: 48px;
+    padding-bottom: 48px;
+    gap: 2rem;
+  }
+
+  .space-overview__videos {
+    flex-direction: row;
+    gap: 50px;
+    margin-top: 2rem;
+    align-items: flex-start;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .video-box.youtube {
+    width: 100%;
+    max-width: 500px;
+    flex: 1 1 500px;
+    order: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .video-box.youtube .youtube-description {
+    margin: 0;
+    color: #000;
+    font-size: 1rem;
+    line-height: 1.5;
+    font-family: "Noto Sans Thai";
+    text-align: left;
+  }
+
+  .video-box.youtube .youtube-description__highlight {
+    color: #02409B;
+    font-family: "Noto Sans Thai";
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+
+  .video-box.tiktok {
+    width: 100%;
+    max-width: 325px;
+    flex: 0 0 325px;
+    order: 2;
+  }
+
+  .video-box.tiktok .tiktok-embed {
+    max-width: 325px !important;
+    min-width: 325px !important;
+  }
+
+  .space-overview .summary-about__header {
+    margin-bottom: 1.5rem;
+  }
+
+  .space-overview .summary-about__header h2 {
+    font-size: 24px;
+    color: #02409B;
+    font-family: "Noto Sans Thai";
+    font-weight: 700;
+    text-align: center;
+  }
+
+  /* Gallery Block (Choose Section) - Tablet */
+  .gallery-block {
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  .gallery-block .container {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .gallery-block .summary-about__header {
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+
+  .gallery-block .summary-about__header h2 {
+    font-size: 24px;
+    color: #02409B;
+    font-family: "Noto Sans Thai";
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+  }
+
+  .gallery-block .summary-about__header p {
+    font-size: 16px;
+    color: #000;
+    font-family: "Noto Sans Thai";
+    line-height: 1.5;
+    margin-top: 12px;
+    margin-bottom: 24px;
+  }
+
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    justify-items: center;
+  }
+
+  .gallery-card {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+  }
+
+  .gallery-card img {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    aspect-ratio: 343 / 225;
+    object-fit: cover;
+  }
+
+  .gallery-content {
+    width: 100%;
+    padding-top: 13px;
+    padding-left: 0px;
+    padding-right: 13px;
+    padding-bottom: 13px;
+  }
+
+  .gallery-content h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #000;
+    font-family: "Noto Sans Thai";
+    margin-bottom: 0.5rem;
+    padding-left: 13px;
+  }
+
+  .gallery-content p {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #000;
+    font-family: "Noto Sans Thai";
+    margin-top: 0.5rem;
+    padding-left: 13px;
+  }
+
+  /* Tenant Slider - Tablet */
+  .gallery-block #voices {
+    margin-top: 3rem;
+    margin-bottom: 2rem;
+  }
+
+  .gallery-block #voices h2 {
+    font-size: 24px;
+    color: #02409B;
+    font-family: "Noto Sans Thai";
+    font-weight: 700;
+    text-align: center;
+  }
+
+  .tenant-slider {
+    width: 100%;
+    height: auto;
+    min-height: 300px;
+    margin: 0 auto;
+  }
+
+  .slide {
+    padding: 2.5rem 2rem;
+    min-height: 300px;
+  }
+
+  .slide-tag {
+    color: #000;
+    font-feature-settings: 'liga' off, 'clig' off;
+    font-family: "Noto Sans Thai";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 40px;
+    margin-bottom: 0.5rem;
+  }
+
+  .slide-content {
+    gap: 0.75rem;
+  }
+
+  .slide-content p {
+    font-size: 16px;
+    line-height: 1.6;
+    font-family: "Noto Sans Thai";
+  }
+
+  .slider-arrow {
+    width: 40px;
+    height: 40px;
+  }
+
+  /* Plans & Rates - Tablet */
+  .plans-rates {
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  .plans-rates .container {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .plans-rates__header {
+    margin-bottom: 2rem;
+  }
+
+  .plans-rates__title {
+    font-size: 24px;
+    padding-left: 16px;
+    border-left-width: 4px;
+    margin-bottom: 1rem;
+    font-family: "Noto Sans Thai";
+  }
+
+  .plans-rates__description {
+    font-size: 18px;
+    margin-bottom: 2rem;
+    line-height: 1.5;
+    font-family: "Noto Sans Thai";
+  }
+
+  .plans-rates__slider {
+    position: relative;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .plans-rates__viewport {
+    overflow: hidden;
+    width: 100%;
+    position: relative;
+    cursor: grab;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: pan-y;
+  }
+
+  .plans-rates__viewport:active {
+    cursor: grabbing;
+  }
+
+  .plans-rates__track {
+    display: flex;
+    transition: transform 0.5s ease;
+    width: calc(100% * 4);
+  }
+
+  .plans-rates__track .plan-card {
+    min-width: calc(100% / 4);
+    flex-shrink: 0;
+    width: calc(100% / 4);
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  .plans-rates__dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 1.5rem;
+  }
+
+  .plans-dot {
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #D9D9D9;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+
+  .plans-dot.active {
+    background: #02409B;
+  }
+
+  .plan-card__media {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 320 / 197.99;
+    background-position: center;
+    background-size: cover;
+  }
+
+  .plan-card__body {
+    padding: 14px 16px 12px;
+  }
+
+  .plan-card__title {
+    font-size: 18px;
+    margin-bottom: 0.75rem;
+    font-family: "Noto Sans Thai";
+  }
+
+  .plan-card__bullets {
+    font-size: 15px;
+    padding-left: 18px;
+    line-height: 1.6;
+    font-family: "Noto Sans Thai";
+  }
+
+  .plan-card__price {
+    font-size: 15px;
+    padding: 8px 14px;
+    font-family: "Noto Sans Thai";
+  }
+
+  .plan-card__actions {
+    padding: 14px 14px 16px;
+  }
+
+  .plan-card__btn--primary {
+    width: 100%;
+    max-width: 100%;
+    height: 44px;
+    font-size: 15px;
+    font-family: "Noto Sans Thai";
+  }
+
+  /* Progress Block - Tablet */
+  .progress-block {
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-top: 48px;
+    padding-bottom: 48px;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .construction-progress {
+    width: 100%;
+  }
+
+  .progress-block .summary-about__header {
+    text-align: left;
+    margin-bottom: 2rem;
+  }
+
+  .progress-block .summary-about__header h2 {
+    font-size: 24px;
+    color: #02409B;
+    font-family: "Noto Sans Thai";
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    line-height: 1.3;
+  }
+
+  .progress-block .summary-about__header p {
+    font-size: 18px;
+    color: #000000;
+    font-family: "Noto Sans Thai";
+    line-height: 1.5;
+    margin-top: 12px;
+    margin-bottom: 24px;
+  }
+
+  .progress-gallery {
+    width: 100vw;
+    margin: 2rem 0 0;
+    position: relative;
+    left: 50%;
+    margin-left: -50vw;
+  }
+
+  .progress-gallery__viewport {
+    padding: 8px 0 14px;
+    cursor: grab;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: pan-x;
+    -webkit-overflow-scrolling: touch;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scroll-padding: 0 28px;
+  }
+
+  .progress-gallery__viewport:active {
+    cursor: grabbing;
+  }
+
+  .progress-gallery__track {
+    gap: 18px;
+    padding: 0 28px 0 28px;
+  }
+
+  .pg-card {
+    width: 360px;
+    height: 270px;
+    flex-shrink: 0;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+  }
+
+  .pg-scrollbar {
+    padding: 18px 28px 0;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .pg-bar {
+    width: 100%;
+    max-width: 100%;
+    height: 16px;
+    padding: 0 14px;
+  }
+
+  .pg-thumb {
+    height: 13px;
+    min-width: 80px;
+  }
+
+  .pg-arrow {
+    width: 12px;
+    height: 12px;
+  }
+
+  /* Floor Guide - Tablet */
+  .section.floor-guide {
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  .floor-guide .summary-about__header {
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+
+  .floor-guide .summary-about__header h2 {
+    font-size: 24px;
+    color: #02409B;
+    font-family: "Noto Sans Thai";
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+  }
+
+  .floor-guide .summary-about__header p {
+    font-size: 18px;
+    color: #000;
+    font-family: "Noto Sans Thai";
+    line-height: 1.5;
+  }
+
+  .floor-guide .container {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .floor-slider {
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .floor-slide {
+    height: auto;
+    min-height: auto;
+    padding: 28px 24px 64px;
+  }
+
+  .floor-slide-content {
+    flex-direction: row;
+    gap: 2rem;
+    align-items: center;
+  }
+
+  .floor-plan-image {
+    width: 50%;
+    flex-shrink: 0;
+  }
+
+  .floor-plan-image img {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    border-radius: 4px;
+  }
+
+  .floor-plan-label {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 0 0 12px 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #222222;
+    font-family: "Noto Sans Thai";
+    text-align: left;
+  }
+
+  .floor-description {
+    width: 50%;
+    height: auto;
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.6;
+    font-weight: 400;
+    color: #000000;
+    font-family: "Noto Sans Thai";
+    text-align: left;
+  }
+
+  .floor-slider .slider-arrow {
+    width: 40px;
+    height: 40px;
+  }
+
+  .floor-slider .slider-arrow.left {
+    left: 12px;
+  }
+
+  .floor-slider .slider-arrow.right {
+    right: 12px;
+  }
+
+  .floor-slider-dots {
+    bottom: 20px;
+  }
+
+  /* About TPA - Tablet */
+  .section.about-tpa {
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+    padding-top: 48px !important;
+    padding-bottom: 48px !important;
+  }
+
+  .about-tpa .container {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .about-tpa__header {
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+
+  .about-tpa__header h2 {
+    font-size: 24px;
+    color: #02409B;
+    font-family: "Noto Sans Thai";
+    font-weight: 700;
+    margin-bottom: 0;
+  }
+
+  .about-tpa__banner {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1985 / 217;
+    border-radius: 0;
+    overflow: hidden;
+  }
+
+  .about-tpa__banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    background-color: transparent;
+  }
+
+}
+
+  .about-tpa__header {
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+
+  .about-tpa__header h2 {
+    font-size: 20px;
+    color: #02409B;
+    font-family: "Noto Sans Thai";
+    font-weight: 700;
+    margin-bottom: 0;
+  }
+
+  .about-tpa__banner {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1985 / 217;
+    border-radius: 0;
+    overflow: hidden;
+  }
+
+  .about-tpa__banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    background-color: transparent;
+  }
+
+/* ==================================================
+   Desktop: >= 992px
+   ================================================== */
+@media (min-width: 992px) {
+  /* Summary About - Responsive Grid */
+  .summary-about__content {
+    max-width: auto;
+  }
+
+  /* Ensure desktop styles from styles.css are applied */
+  .summary-about__header h2 {
+    margin: 0 !important;
+    font-size: 2.5rem !important;
+    color: #02409B !important;
+    font-weight: 700 !important;
+    position: relative !important;
+    padding-left: 1.5rem !important;
+    width: 1217px !important;
+    font-family: var(--font-sans) !important;
+    line-height: normal !important;
+    text-align: left !important;
+  }
+
+  /* Ensure desktop styles from styles.css are applied */
+  .about-tpa,
+  .section.about-tpa {
+    padding-left: 63px !important;
+    padding-right: 63px !important;
+    padding-top: 80px !important;
+    padding-bottom: 80px !important;
+  }
+
+  /* Plans & Rates - Desktop: Use grid layout instead of slider */
+  .plans-rates__slider {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 319.996px));
+    justify-content: center;
+    gap: 18px;
+  }
+
+  .plans-rates__viewport {
+    display: contents;
+  }
+
+  .plans-rates__track {
+    display: contents;
+  }
+
+  .plans-rates__track .plan-card {
+    min-width: auto;
+    width: min(319.996px, 100%);
+    max-width: 319.996px;
+    margin: 0;
+  }
+
+  .plans-rates__dots {
+    display: none;
+  }
+
+}
+
+/* ==================================================
+   Large Desktop: >= 1200px
+   ================================================== */
+@media (min-width: 1200px) {
+  .summary-about__content {
+    width: auto;
+  }
+}
+
+/* ==================================================
+   Extra Large: >= 1440px
+   ================================================== */
+@media (min-width: 1440px) {
+  .hero-highlight-cards {
+    width: 100vw;
+  }
+}
+
+/* ==================================================
+   Print Styles
+   ================================================== */
+@media print {
+  .hero-block,
+  .hero-highlight-cards {
+    display: none;
+  }
+
+  .section {
+    page-break-inside: avoid;
+  }
+}
